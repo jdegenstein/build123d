@@ -188,6 +188,7 @@ __all__ = [
     "Pos",
     "RotationLike",
     "ShapeList",
+    "SkipClean",
     "topo_distance_to",
     "Axis",
     "Color",
